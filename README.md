@@ -1,8 +1,8 @@
 # Lossless Convexification Powered Descent Guidance (LCVX-PDG)
 
-![Powered Descent Animation](figs/min_error_trajectory.gif)
+![Powered-descent landing replay](figs/lcvx_landing.gif)
 
-*Low-fidelity animation of the powered-descent trajectory produced by the minimum-error guidance solution.  The plume length/color vary with instantaneous thrust, and the vehicle model is fully 3-D.*
+*Final seconds of the minimum-fuel solution, flown by a Falcon 9-style booster on Mars. Position, attitude and thrust come straight from the solver output; plume length follows thrust magnitude. Explore the full descent in 3D in the [interactive replay](https://nicholasnatsoulas.com/lcvx-landing.html).*
 
 This repository implements the Lossless Convexification approach for the Soft Landing Optimal Control Problem as described in the paper:
 
